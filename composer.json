@@ -1,0 +1,33 @@
+{
+    "name": "webflixtec/sdk-php-hubsoft",
+    "description": "SDK das APIs ERP Hubsoft",
+    "keywords": ["api", "library", "psr-4", "evolution-api", "sdk"],
+    "homepage": "https://github.com/Webflix-Tecnologia/sdk-php-hubsoft",
+    "type": "library",
+    "license": "proprietary",
+    "authors": [
+        {
+            "name": "Weslley Ceresa",
+            "email": "webflix.tecnologia@gmail.com",
+            "homepage": "https://www.webflix.tec.br"
+        }
+    ],
+    "require": {
+        "php": ">=8.2",
+        "guzzlehttp/guzzle": "^7",
+        "spatie/array-to-xml": "^2.17"
+    },
+    "autoload": {
+        "psr-4": {
+            "HubApi\\": "src/"
+        }
+    },
+    "scripts": {
+        "test": []
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true,
+    "require-dev": {
+        "victorjonsson/markdowndocs": "^1.3"
+    }
+}
