@@ -1,7 +1,7 @@
 {
     "name": "webflixtec/sdk-php-hubsoft",
     "description": "SDK das APIs ERP Hubsoft",
-    "keywords": ["api", "library", "psr-4", "evolution-api", "sdk"],
+    "keywords": ["api", "library", "psr-4", "hubsoft", "sdk"],
     "homepage": "https://github.com/Webflix-Tecnologia/sdk-php-hubsoft",
     "type": "library",
     "license": "proprietary",
