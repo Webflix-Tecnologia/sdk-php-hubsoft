@@ -17,7 +17,7 @@ class Autenticacao extends HubApiController{
 
             $body = (string)$response->getBody();
                         
-            return new Entities\Token($body);
+            return new Entities\Token($body, date('Y-m-d H:i:s'));
             
         } catch (RequestException $ex) {
             

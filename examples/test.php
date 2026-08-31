@@ -6,7 +6,7 @@ ini_set('display_errors', 1);
 require __DIR__ . "/../vendor/autoload.php";
 
 $config = [
-    'baseUrl' => 'https://api.rostelecom.hubsoft.com.br/',
+    'baseUrl' => 'https://api.xxxxxxx.hubsoft.com.br/',
 ];
 
 $hubApiAutenticacao = new \HubApi\Autenticacao($config);

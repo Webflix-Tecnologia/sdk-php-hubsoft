@@ -7,9 +7,10 @@ class Token {
     public $expires_in;
     public $refresh_token;
     public $token_type;
+    public $createdAt;
     public $expireAt;
     
-    public function __construct($tokenString = null) {
+    public function __construct($tokenString = null, $createdAt = null) {
         if($tokenString){
             $tokenJson = json_decode($tokenString);
             
@@ -17,12 +18,18 @@ class Token {
                 throw new \Exception('JSON Token inválido!');
             }
             
+            if(!$createdAt){
+                throw new \Exception('Informe a data de criação');
+            }
+            
+            $this->createdAt = $createdAt;
+            
             $this->access_token = $tokenJson?->access_token;
             $this->expires_in = $tokenJson?->expires_in;
             $this->refresh_token = $tokenJson?->refresh_token;
             $this->token_type = $tokenJson?->token_type;
             
-            $dateTime = new \DateTime();
+            $dateTime = new \DateTime($this->createdAt);
             $dateTime->modify("+{$this->expires_in} seconds");
             
             $this->expireAt = $dateTime->format('Y-m-d H:i:s');
